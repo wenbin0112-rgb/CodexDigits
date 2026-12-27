@@ -1,0 +1,27 @@
+# Per-computer preferences and installed copies
+display.txt
+/사용법.txt
+*.lnk
+*.exe
+*.pdb
+*.log
+
+# Local build, release preparation and editor files
+/build/
+/dist/
+/.publish/
+/bin/
+/obj/
+.vs/
+.vscode/
+Thumbs.db
+Desktop.ini
+
+# Never commit local credentials
+.env
+.env.*
+.auth/
+auth.json
+.codex/
+*.key
+*.pem
